@@ -1,5 +1,7 @@
 # Research Papers
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18475590.svg)](https://doi.org/10.5281/zenodo.18475590)
+
 A collection of research papers on embedded systems, control systems, and AI safety.
 
 **Author:** Alex Odhiambo Haya  
@@ -82,36 +84,51 @@ Under the following terms:
 
 ## Citation
 
-If you use or reference these papers, please cite as:
+If you use or reference these papers, please cite:
 
 ```bibtex
-@misc{haya2025neurofuzzy,
-  author = {Haya, Alex Odhiambo},
-  title = {Design and Implementation of a Neuro-Fuzzy Controller for DC Motor Speed Regulation Using Raspberry Pi 4},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/alexhaya4/research-papers}
+@software{haya_2025_18475590,
+  author       = {Haya, Alex Odhiambo},
+  title        = {Research Papers on Embedded Systems and AI Safety},
+  month        = feb,
+  year         = 2025,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.18475590},
+  url          = {https://doi.org/10.5281/zenodo.18475590}
+}
+```
+
+### Individual Paper Citations
+
+```bibtex
+@article{haya2025neurofuzzy,
+  author  = {Haya, Alex Odhiambo},
+  title   = {Design and Implementation of a Neuro-Fuzzy Controller for DC Motor Speed Regulation Using Raspberry Pi 4},
+  year    = {2025},
+  doi     = {10.5281/zenodo.18475590},
+  url     = {https://github.com/alexhaya4/research-papers}
 }
 
-@misc{haya2025canbus,
-  author = {Haya, Alex Odhiambo},
-  title = {Real-Time CAN Bus Data Visualization System Using ESP32-S3 and Integrated LCD Display},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/alexhaya4/research-papers}
+@article{haya2025canbus,
+  author  = {Haya, Alex Odhiambo},
+  title   = {Real-Time CAN Bus Data Visualization System Using ESP32-S3 and Integrated LCD Display},
+  year    = {2025},
+  doi     = {10.5281/zenodo.18475590},
+  url     = {https://github.com/alexhaya4/research-papers}
 }
 
-@misc{haya2025aisafety,
-  author = {Haya, Alex Odhiambo},
-  title = {Hallucination Detection and Vulnerability Discovery in Large Language Models: A Red Team Evaluation Framework for AI Safety},
-  year = {2025},
-  publisher = {GitHub},
-  url = {https://github.com/alexhaya4/research-papers}
+@article{haya2025aisafety,
+  author  = {Haya, Alex Odhiambo},
+  title   = {Hallucination Detection and Vulnerability Discovery in Large Language Models: A Red Team Evaluation Framework for AI Safety},
+  year    = {2025},
+  doi     = {10.5281/zenodo.18475590},
+  url     = {https://github.com/alexhaya4/research-papers}
 }
 ```
 
 ---
 
 ## Contact
-(on profile)
+
 For questions or collaborations, feel free to open an issue in this repository.
